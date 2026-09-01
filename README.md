@@ -18,33 +18,32 @@
 
 ### Language
 
-* Java
-* C/C++
+* `Java`
+* `C/C++`
 
 ### Backend
 
-* Spring Boot
-* Spring Data JPA
+* `Spring Boot`
+* `Spring Data JPA`
 
 ### Database
 
-* MySQL
-* Flyway
+* `MySQL`
+* `Flyway`
 
 ### Infrastructure & DevOps
 
-* AWS EC2
-* Docker
-* Nginx
-* Linux (Ubuntu)
-* GitHub Actions
+* `AWS EC2`
+* `Docker`
+* `Nginx`
+* `Linux (Ubuntu)`
+* `GitHub Actions`
 
 ### Tools
 
-* Git
-* GitHub
-* IntelliJ IDEA
-* Notion
+* `Git`
+* `GitHub`
+* `Notion`
 
 ---
 
